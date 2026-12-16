@@ -15,10 +15,10 @@ I'm a Computer Science student passionate about technology, programming, data an
 
 ### 💻 Technical Skills
 
-- **Programming:** Python, Java (Learning)
+- **Programming:** Python, C++(Learning)
 - **Data Analysis:** NumPy, Pandas (Learning)
 - **Web Development:** HTML, CSS, JavaScript
-- **Tools:** VS Code, Git, GitHub
+- **Tools:** VS Code, GitHub
 
 ### 📂 Projects
 
@@ -34,7 +34,7 @@ Python | DSA | Statistics | Data Science
 
 ### 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/kavya-k-1a175b300
 - GitHub: https://github.com/kavya-byte-code
 
 ---
