@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Kavya! 👋
 
-<!--
-**kavya-byte-code/kavya-byte-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 B.Tech CSE (Data Science) Student | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about technology, programming, data and problem-solving.
+
+- 🎓 Pursuing B.Tech in CSE (Data Science).
+- 🐍 Learning Python and Data Structures & Algorithms.
+- 📊 Exploring Data Analytics and Data Science.
+- 🌐 Exploring Front-End Development.
+- 🚀 Building projects and improving my technical skills.
+- 🎯 My goal is to become a Data Scientist.
+
+### 💻 Technical Skills
+
+- **Programming:** Python, Java (Learning)
+- **Data Analysis:** NumPy, Pandas (Learning)
+- **Web Development:** HTML, CSS, JavaScript
+- **Tools:** VS Code, Git, GitHub
+
+### 📂 Projects
+
+- Retail Sales Analytics
+- Currency Converter
+- Weather App
+- Country Information App
+- Travel Planner
+
+### 🌱 Currently Learning
+
+Python | DSA | Statistics | Data Science
+
+### 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL here
+- GitHub: https://github.com/kavya-byte-code
+
+---
+
+⭐ Thanks for visiting my profile! Let's learn and grow together.
